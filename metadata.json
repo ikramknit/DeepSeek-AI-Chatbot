@@ -1,0 +1,5 @@
+{
+  "name": "DeepSeek AI Chatbot",
+  "description": "A sleek and modern chatbot interface, inspired by DeepSeek, powered by Google's Gemini API for intelligent and responsive conversations.",
+  "requestFramePermissions": []
+}
